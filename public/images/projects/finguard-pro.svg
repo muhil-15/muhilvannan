@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Editorial cover plate for FinGuard Pro IEEE research paper">
+  <defs>
+    <radialGradient id="s7" cx="50%" cy="52%" r="48%">
+      <stop offset="0%" stop-color="#C6F135" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0E1013" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#0E1013"/>
+  <rect width="800" height="500" fill="url(#s7)"/>
+  <rect x="28" y="28" width="744" height="444" fill="none" stroke="#282D35" stroke-width="1"/>
+  <!-- Explainable AI transparent decision lattice / shield geometry -->
+  <g transform="translate(400 245)">
+    <!-- Decision edges -->
+    <g stroke="#39404C" stroke-width="1.2">
+      <line x1="-220" y1="-80" x2="-90" y2="-30"/>
+      <line x1="-220" y1="0" x2="-90" y2="-30"/>
+      <line x1="-220" y1="0" x2="-90" y2="45"/>
+      <line x1="-220" y1="80" x2="-90" y2="45"/>
+      <line x1="-90" y1="-30" x2="90" y2="-50"/>
+      <line x1="-90" y1="-30" x2="90" y2="10"/>
+      <line x1="-90" y1="45" x2="90" y2="10"/>
+      <line x1="-90" y1="45" x2="90" y2="70"/>
+      <line x1="90" y1="-50" x2="220" y2="0"/>
+      <line x1="90" y1="10" x2="220" y2="0"/>
+      <line x1="90" y1="70" x2="220" y2="0"/>
+    </g>
+    <!-- Highlighted explainable pathway -->
+    <polyline points="-220,0 -90,-30 90,10 220,0" fill="none" stroke="#C6F135" stroke-width="2"/>
+    <!-- Central diamond shield frame -->
+    <polygon points="0,-105 98,0 0,105 -98,0" fill="#14171D" fill-opacity="0.55" stroke="#C6F135" stroke-width="1.1" stroke-dasharray="5 5"/>
+    <!-- Nodes -->
+    <g fill="#181C22" stroke="#9CA3AF" stroke-width="1.4">
+      <circle cx="-220" cy="-80" r="6"/>
+      <circle cx="-220" cy="80" r="6"/>
+      <circle cx="-90" cy="45" r="7"/>
+      <circle cx="90" cy="-50" r="7"/>
+      <circle cx="90" cy="70" r="7"/>
+    </g>
+    <g fill="#C6F135" stroke="#0E1013" stroke-width="2">
+      <circle cx="-220" cy="0" r="8"/>
+      <circle cx="-90" cy="-30" r="9"/>
+      <circle cx="90" cy="10" r="9"/>
+      <circle cx="220" cy="0" r="10"/>
+    </g>
+  </g>
+  <text x="52" y="64" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" letter-spacing="2.4" fill="#9CA3AF">CASE 07 · IEEE CONFERENCE PAPER</text>
+  <text x="748" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" letter-spacing="2" fill="#C6F135">EXPLAINABLE AI</text>
+  <text x="52" y="446" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#F5F3EE">FinGuard Pro</text>
+  <text x="748" y="446" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" letter-spacing="1.6" fill="#9CA3AF">FRAUD &amp; COMPLIANCE</text>
+  <rect x="52" y="76" width="32" height="1.5" fill="#C6F135"/>
+</svg>

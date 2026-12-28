@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Editorial cover plate for BrewBuddy vs Starbucks">
+  <!-- Split polarity editorial composition -->
+  <rect x="0" y="0" width="400" height="500" fill="#ECE8DF"/>
+  <rect x="400" y="0" width="400" height="500" fill="#121316"/>
+  <rect x="28" y="28" width="744" height="444" fill="none" stroke="#6E6A61" stroke-width="0.9" opacity="0.5"/>
+  <!-- Left vessel geometry (warm local coffee challenger) -->
+  <g transform="translate(230 250)">
+    <circle r="102" fill="none" stroke="#141518" stroke-width="1.2"/>
+    <circle r="68" fill="#141518"/>
+    <circle r="46" fill="#C9B9A2"/>
+    <circle r="20" fill="#141518" opacity="0.25"/>
+  </g>
+  <!-- Right vessel geometry (global icon) -->
+  <g transform="translate(570 250)">
+    <circle r="102" fill="none" stroke="#C6F135" stroke-width="1.2" opacity="0.75"/>
+    <circle r="68" fill="#F5F3EE"/>
+    <circle r="46" fill="#1E2126"/>
+    <circle r="16" fill="#C6F135"/>
+  </g>
+  <!-- Central axis comparison divider -->
+  <line x1="400" y1="90" x2="400" y2="410" stroke="#C6F135" stroke-width="1.2"/>
+  <rect x="378" y="232" width="44" height="36" fill="#121316" stroke="#C6F135" stroke-width="1.2"/>
+  <text x="400" y="255" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" letter-spacing="1.5" fill="#C6F135">VS</text>
+  <text x="52" y="64" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" letter-spacing="2.4" fill="#55585F">CASE 05 · COMPARISON</text>
+  <text x="748" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" letter-spacing="2" fill="#C6F135">DIFFERENTIATION</text>
+  <text x="52" y="446" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#141518">BrewBuddy</text>
+  <text x="748" y="446" text-anchor="end" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#F5F3EE">Starbucks</text>
+</svg>

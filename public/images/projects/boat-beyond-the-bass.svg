@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Editorial cover plate for boAt — Beyond the Bass">
+  <defs>
+    <pattern id="g1" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#262930" stroke-width="0.75"/>
+    </pattern>
+    <radialGradient id="s1" cx="62%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#C6F135" stop-opacity="0.13"/>
+      <stop offset="65%" stop-color="#C6F135" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#121316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#121316"/>
+  <rect width="800" height="500" fill="url(#g1)" opacity="0.65"/>
+  <rect width="800" height="500" fill="url(#s1)"/>
+  <!-- Outer editorial hairline -->
+  <rect x="28" y="28" width="744" height="444" fill="none" stroke="#2A2E35" stroke-width="1"/>
+  <!-- Acoustic concentric wave rings -->
+  <g transform="translate(500 250)">
+    <circle r="190" fill="none" stroke="#2C3038" stroke-width="1"/>
+    <circle r="154" fill="none" stroke="#363B45" stroke-width="1"/>
+    <circle r="120" fill="none" stroke="#454B57" stroke-width="1" stroke-dasharray="3 6"/>
+    <circle r="86" fill="none" stroke="#C6F135" stroke-width="1.25" opacity="0.8"/>
+    <circle r="54" fill="#1A1C21" stroke="#5A616E" stroke-width="1"/>
+    <!-- Minimalist equalizer / frequency arcs -->
+    <path d="M -28 0 Q -14 -26 0 0 T 28 0" fill="none" stroke="#C6F135" stroke-width="2" stroke-linecap="round"/>
+    <circle r="5" fill="#C6F135"/>
+    <!-- Vertical soundwave bars left side -->
+    <g stroke="#F5F3EE" stroke-width="2" stroke-linecap="round" opacity="0.85">
+      <line x1="-260" y1="-12" x2="-260" y2="12"/>
+      <line x1="-246" y1="-34" x2="-246" y2="34"/>
+      <line x1="-232" y1="-22" x2="-232" y2="22"/>
+      <line x1="-218" y1="-58" x2="-218" y2="58"/>
+      <line x1="-204" y1="-38" x2="-204" y2="38"/>
+      <line x1="-190" y1="-16" x2="-190" y2="16"/>
+    </g>
+    <g stroke="#C6F135" stroke-width="2" stroke-linecap="round">
+      <line x1="-176" y1="-44" x2="-176" y2="44"/>
+      <line x1="-162" y1="-26" x2="-162" y2="26"/>
+    </g>
+    <!-- Axis ticks -->
+    <line x1="-300" y1="0" x2="215" y2="0" stroke="#30343D" stroke-width="1"/>
+    <line x1="0" y1="-205" x2="0" y2="205" stroke="#30343D" stroke-width="1"/>
+  </g>
+  <!-- Editorial index labels -->
+  <text x="52" y="64" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" letter-spacing="2.4" fill="#9CA3AF">CASE 01 · BRAND AUDIT</text>
+  <text x="52" y="446" font-family="Georgia, serif" font-style="italic" font-size="22" fill="#F5F3EE" opacity="0.9">Beyond the Bass</text>
+  <text x="748" y="64" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11" letter-spacing="2" fill="#C6F135">POSITIONING</text>
+  <rect x="52" y="76" width="32" height="1.5" fill="#C6F135"/>
+</svg>
